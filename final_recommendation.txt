@@ -1,0 +1,4 @@
+An A/B test was conducted to compare control and test groups.
+Although the test group showed a higher conversion rate, the p-value was greater than 0.05.
+This indicates that the observed difference is not statistically significant.
+Recommendation: Do not roll out the test version yet. Collect more data or run the experiment longer.
